@@ -1,4 +1,4 @@
-![It’s Flo Bro! – Nur noch eine Runde. A railway station overlooking three worlds.](assets/itsflobro-backview-v5.jpg)
+![It’s Flo Bro! – Nur noch eine Runde. Neon workshop with a retro PC, gamepad, AI hologram and 3D printer.](assets/itsflobro-neon-werkstatt.jpg)
 
 ## Living Worlds
 
