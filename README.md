@@ -1,4 +1,4 @@
-![It’s Flo Bro! – Nur noch eine Runde. A railway station overlooking three worlds.](assets/itsflobro.jpg)
+![It’s Flo Bro! – Nur noch eine Runde. A railway station overlooking three worlds.](assets/itsflobro-backview-v5.jpg)
 
 ## Living Worlds
 
